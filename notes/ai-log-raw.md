@@ -1,0 +1,14 @@
+# AI log (ghi liên tục)
+
+| Thời điểm | Tôi hỏi AI gì | AI trả lời/làm gì | Tôi dùng / bỏ / sửa | Kiểm lại bằng cách nào |
+|---|---|---|---|---|
+| 2026-11-30 | Tạo cấu trúc thư mục cho bài lab | Tạo README, teardown.md, notes/ | Dùng | Đối chiếu với memo.md |
+| 2026-11-30 | Tìm hiểu TruyenHD có dùng AI không | Search web + đọc trang App Store (mô tả, lịch sử phiên bản, IAP) | Dùng làm nháp timeline + moat | Cần tự mở app nghe TTS, kiểm bản Android/website |
+| 2026-11-30 | Tìm bản Android + website | Không tìm được Google Play; truyenhdx.com không truy cập được, /privacy/ 404 | Ghi nhận | Tôi tự mở app: không chọn giọng, có Android + web |
+| 2026-11-30 | Đổi sản phẩm TruyenHD → Shopee (vì TruyenHD gần như không có AI) | Bỏ ghi chú cũ về TruyenHD (không giữ trong repo), search AI + lịch sử Shopee, dựng nháp timeline/JTBD/moat | Đang dùng làm nháp | Cần tự đọc từng link, kiểm ngày, bổ sung link Shopee Live/SPX/ShopeePay |
+| 2026-11-30 | Điền ô ❓ trong timeline-raw, viết §1 (3 nước đi) | Điền ngày/link từ sources.md; phát hiện link #1 chết và tìm nguồn thay (#26–28); chọn SPX thay Shopee Live vì link tốt hơn; dùng số Q&Me thay cho 23%→35% không có nguồn | Đang dùng | Tôi cần tự mở #26–28 và đọc lại §1 |
+| 2026-11-30 | Viết §2 JTBD + bốn lực (phía seller) | Viết lại JTBD, điền 4 lực kèm số nguồn, chọn nỗi lo là lực mạnh nhất; đọc lại #11 (không có chuyện phí/Facebook/di cư seller); mở #8 bị 403; báo lực đẩy chưa có nguồn trực tiếp | Đang dùng | Tôi cần tự mở #8 và tìm nguồn cho lực đẩy |
+| 2026-11-30 | Dựng bảng §3 wrapper/moat | Điền moat-raw.md: 9 lớp, gắn số nguồn, cột "model ngày mai" + "chép 6 tháng"; bỏ "hàng trăm triệu user" vì không có nguồn; đề xuất hướng kết luận "AI mỏng, tổng thể dày" | Dùng, tự sửa lớp hiệu ứng mạng thành "đang yếu đi" và tự viết vế "sai nếu" | Đối chiếu từng ô bằng chứng với sources.md |
+| 2026-11-30 | Viết §4 Dự đoán | Chọn lớp "hiệu ứng mạng" (lớp duy nhất đang yếu đi) thay vì kênh ChatGPT vì Sea không công bố số đơn từ ChatGPT nên khó kiểm chứng; dự đoán Shopee < 50% GMV nhưng vẫn đứng thứ nhất trong báo cáo Q&Me kỳ 05/2026–04/2027; tự tính thử: nếu giữ tốc độ +21%/+83% thì TikTok Shop vượt → nêu lý do vì sao không dự đoán điều đó | Đang dùng | Tôi cần kiểm lại số ở #10, #11, #24 và tự quyết ngưỡng 50% |
+| 2026-11-30 | Viết §5 AI log từ ai-log-raw.md | Thêm dòng này vào log; gom các dòng log thành bảng 3 cột trong teardown.md; đánh dấu ⚠️ những ô "kiểm lại" mà log ghi là chưa làm; phát hiện log thiếu dòng cho §3 | Đang dùng | Tôi cần tự đối chiếu từng dòng §5 với log, làm các bước ⚠️ rồi thay bằng kết quả thật |
+| 2026-11-30 | Kiểm lại các nguồn ⚠️ trong §5 | Mở #26, #27, #28, #10, #11, #24: đều khớp số đã trích (#24: Voucher Xtra chỉ "some rates" ~4%→5,5%, tên gốc là "visibility maintenance"); #8 vẫn 403 | Dùng, điền cột kiểm lại trong §5; giữ ⚠️ cho #8, lực đẩy, sự kiện sale | Đọc nguyên văn câu trích trong từng bài |
