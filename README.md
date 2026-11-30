@@ -38,4 +38,4 @@
 - [x] §3: câu kết luận đúng mẫu, có vế "Kết luận này sai nếu…"
 - [x] §4: ≥1 dự đoán 6–12 tháng, có trích lớp ở §3
 - [x] §5: tách rõ việc AI làm / việc tự làm / cách kiểm lại
-- [ ] Mọi link đều mở được (kiểm tự động 30/11/2026: tất cả trả 200, trừ #4 nasdaq và #8 mb.com.ph trả 403 → cần mở bằng trình duyệt)
+- [x] Mọi link đều mở được (kiểm 30/11/2026; #4 nasdaq và #8 mb.com.ph chặn bot nhưng mở bằng trình duyệt được)

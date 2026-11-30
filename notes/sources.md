@@ -47,6 +47,6 @@
 - **Shopee Live ở VN:** chưa tìm được ngày ra mắt chính xác. Chỉ biết ra mắt Malaysia 5/2019 (#13) và đã chạy ở VN trong năm 2019 (#14) → ghi "khoảng 2019".
 - **SPX:** đăng ký kinh doanh 21/04/2020 (#16), VIR ghi "launched in 2020" (#17) → ghi "2020".
 - **Link #1 chết** → thay bằng #26. Không có nguồn nào xác nhận "miễn phí cho seller" năm 2016 → không ghi vào §1.
-- **#8 không mở được** (HTTP 403, kiểm 30/11/2026). §2 đang trích tên công cụ (Product AI Optimizer, Chat AI Assistant) theo dòng ghi trong bảng → cần tự mở bằng trình duyệt để xác nhận, hoặc thay bằng #7 (cũng nói về công cụ AI cho seller).
+- **#8 trả 403 khi kiểm tự động** (30/11/2026), nhưng tự mở bằng trình duyệt thì vào được (#4 cũng vậy). ~~ §2 đang trích tên công cụ (Product AI Optimizer, Chat AI Assistant) theo dòng ghi trong bảng → cần tự mở bằng trình duyệt để xác nhận, hoặc thay bằng #7 (cũng nói về công cụ AI cho seller).~~ ✅ đã mở được
 - **#11 (đọc lại 30/11/2026):** không nói về phí sàn, không nhắc Facebook, không nói seller Shopee chuyển sang TikTok Shop. Bài chỉ đưa số seller hai bên (H1/2025) → khi dùng cho "nỗi lo" phải lấy chuyện phí từ #21–#24.
 - **Lực đẩy (§2) chưa có nguồn trực tiếp** về nỗi khổ khi bán qua Facebook/Zalo → cần tìm thêm (khảo sát seller, bài báo, review).
