@@ -44,7 +44,7 @@
 | Lực | Nội dung | Bằng chứng |
 |---|---|---|
 | Đẩy (push, bất mãn với cách cũ) | Bán qua Facebook/Zalo thì phải tự tìm khách, tự trả lời chat, tự lo giao hàng và thu tiền. | ⚠️ Chưa có nguồn nói thẳng về nỗi khổ của seller Facebook/Zalo. Bằng chứng gián tiếp: khi ra mắt, Shopee tự giới thiệu là sàn C2C có sẵn chat, giao hàng tận nơi và thanh toán an toàn (#26), tức là đúng những khâu người bán qua mạng xã hội phải tự làm. |
-| Kéo (pull, sức hút của sản phẩm mới) | Có sẵn người mua, có công cụ AI trả lời chat và làm đẹp listing thay seller. | Shopee có Chat AI Assistant trả lời các câu hỏi thường gặp (tình trạng đơn, giao hàng, còn hàng) và Product AI Optimizer gợi ý size, tự tạo poster sản phẩm (#8; ví dụ là seller ở Philippines, không phải VN). Theo Sea, chatbot xử lý ~80% câu hỏi và chi phí CSKH mỗi lượt giảm 30% (#4). Về người mua: Shopee vẫn chiếm 53% GMV của 4 sàn lớn (05/2025–04/2026, theo Q&Me, #10). |
+| Kéo (pull, sức hút của sản phẩm mới) | Có sẵn người mua, có công cụ AI trả lời chat và làm đẹp listing thay seller. | Shopee có Chat AI Assistant trả lời các câu hỏi thường gặp (tình trạng đơn, giao hàng, còn hàng) và Product AI Optimizer gợi ý size, tự tạo poster sản phẩm (#8; ví dụ là seller ở Philippines, không phải VN). Theo Sea, chatbot xử lý ~80% câu hỏi và chi phí CSKH mỗi lượt giảm ~30% YoY (#4, số toàn Shopee, không riêng VN). Về người mua: Shopee vẫn chiếm 53% GMV của 4 sàn lớn (05/2025–04/2026, theo Q&Me, #10). |
 | Thói quen (habit, giữ chân cách cũ) | Seller đã quen bán qua Facebook, có sẵn khách quen, và vẫn coi mạng xã hội là đường lui. | Khi Shopee thu "phí hạ tầng" 3.000đ/đơn, tiểu thương dọa chuyển sang bán qua mạng xã hội. Chị Hoa (~50 đơn/ngày) mất hơn 4 triệu đ/tháng riêng cho khoản phí này (#23). |
 | Nỗi lo (anxiety, sợ khi chuyển) | Phí sàn tăng liên tục, TikTok Shop giành khách, nhiều seller rời sàn. | Số seller hoạt động trên Shopee giảm 32% còn ~210.000 ở H1/2025, còn seller TikTok Shop tăng 96% (theo VinVentures, #11). Phí tăng từ 4% lên tới 10%, tổng phí 6,5–15%/đơn (#22). Một seller nói: "Fees keep increasing while we have to lower product prices… How are we supposed to make a profit?" (#21). |
 
@@ -58,15 +58,15 @@
 
 | Lớp | Có / Không | Bằng chứng |
 |---|---|---|
-| Model nền: model riêng Compass Max v3.5 | Có | Sea có model nền riêng Compass Max v3.5 (#4). Nhưng cùng lúc Sea vẫn hợp tác AI với Google (02/2026, #6) và OpenAI (22/06/2026, #2), tức là không chỉ dựa vào model tự làm. |
+| Model nền: model riêng Compass Max v3.5 | Có | Theo Sea, model nền riêng Compass Max v3.5 và các biến thể đang chạy các tính năng AI trên Shopee (#4). Nhưng cùng lúc Sea vẫn hợp tác AI với Google (02/2026, #6) và OpenAI (22/06/2026, #2), tức là không chỉ dựa vào model tự làm. |
 | Workflow: AI cho seller (listing, ảnh, chat tự động) | Có | Chat AI Assistant (kèm FAQ Assistant, Auto Reply), Product AI Optimizer (gợi ý size, tự tạo poster), Image Optimizer (chọn ảnh bìa theo dữ liệu hiệu quả) (#8, bối cảnh Philippines). Công cụ AI cho livestream, video ngắn, CSKH, phân tích (#7). Brand Max, AI livestream, phòng thử đồ ảo (#5). |
-| UX: AI search, gợi ý, chatbot CSKH | Có | Theo Sea, AI search/gợi ý/công cụ nội dung giúp conversion tăng 14% YoY ở Q1; chatbot xử lý ~80% câu hỏi, chi phí CSKH mỗi lượt giảm 30% (#4). Điều khoản của Shopee về chatbot và AI tóm tắt review/listing ghi rõ không cam kết tăng doanh số (#9). |
+| UX: AI search, gợi ý, chatbot CSKH | Có | Theo Sea, AI search/gợi ý/công cụ nội dung cho seller giúp tỉ lệ chuyển đổi mua hàng tăng 14% YoY ở Q1/2026; chatbot xử lý ~80% câu hỏi, chi phí CSKH mỗi lượt giảm ~30% YoY (#4, số toàn Shopee, không riêng VN). Điều khoản của Shopee về chatbot và AI tóm tắt review/listing ghi rõ không cam kết tăng doanh số (#9). |
 | Dữ liệu độc quyền: dữ liệu giao dịch và hành vi mua | Có | Shopee có GMV $7,29 tỷ, chiếm 53% GMV của 4 sàn lớn (05/2025–04/2026, theo Q&Me, #10). Mỗi đơn là một điểm dữ liệu mua thật. Xu được thưởng khi điểm danh, chơi mini-game, đánh giá đơn hàng (#20), nên người mua để lại thêm dữ liệu hành vi. |
 | Hiệu ứng mạng: người mua ↔ seller | Có, nhưng đang yếu đi | Số seller hoạt động giảm 32% còn ~210.000 ở H1/2025, trong khi seller TikTok Shop tăng 96% (theo VinVentures, #11). Thị phần GMV giảm từ 61% xuống 53% (theo Q&Me, #10). |
 | Hạ tầng vật lý: logistics SPX và kho | Có | SPX Express đăng ký kinh doanh 21/04/2020 (#16). Trung tâm phân loại VSIP Bắc Ninh rộng 100.000 m², xử lý 2,5 triệu đơn/ngày (#17). Trung tâm Hưng Yên rộng 170.000 m², xử lý 7 triệu đơn/ngày, vận hành từ 2027; SPX có 20 trung tâm phân loại lớn (#18). |
 | Chi phí chuyển đổi: thanh toán ShopeePay và Xu | Có | Từ 08/06/2021, ví AirPay đổi tên thành ShopeePay, số dư giữ nguyên (#19). Xu là "điểm thưởng độc quyền của Shopee", không đổi ra tiền mặt, chỉ dùng trừ tiền đơn, nạp thẻ, đổi voucher (#20), nên người dùng có lý do ở lại. |
 | Thương hiệu | Có | Shopee ở Việt Nam từ 2016 (#26) và vẫn dẫn thị trường với 53% GMV (#10), dù đã tăng phí nhiều lần (#21–#24). ⚠️ Chưa có nguồn cho vai trò của các sự kiện sale 9.9/11.11/12.12. |
-| Phân phối: kênh qua ChatGPT | Có (2026) | Shopee có mặt trong ChatGPT từ 01/2026 (#3). Sea ký hợp tác chiến lược với OpenAI ngày 22/06/2026, gồm ChatGPT for Business cho seller (#2). |
+| Phân phối: kênh qua ChatGPT | Có (2026) | Shopee có mặt trong ChatGPT từ 01/2026 (#3); app Shopee trong ChatGPT có ở 8 thị trường, gồm Việt Nam: người dùng tìm sản phẩm bằng hội thoại rồi chuyển sang Shopee để mua (#4). Sea ký hợp tác chiến lược với OpenAI ngày 22/06/2026, gồm ChatGPT for Business cho seller (#2). |
 
 ### 3.2 Thử "model ngày mai"
 Nếu model nền mạnh hơn hẳn, từng lớp trên **bền** hay chỉ đang **bù cho model yếu**?
@@ -117,7 +117,7 @@ Lớp bọc của **Shopee** **dày**, vì dù lớp AI **mỏng** (model nền 
 
 ## §5. AI log
 
-Gom từ [notes/ai-log-raw.md](notes/ai-log-raw.md) (13 lượt hỏi AI, kể cả các lượt kiểm bài trước khi nộp).
+Gom từ [notes/ai-log-raw.md](notes/ai-log-raw.md) (14 lượt hỏi AI, kể cả các lượt kiểm bài trước khi nộp).
 
 | Việc AI làm | Việc tôi tự làm | Tôi đã kiểm lại thế nào |
 |---|---|---|
@@ -128,7 +128,7 @@ Gom từ [notes/ai-log-raw.md](notes/ai-log-raw.md) (13 lượt hỏi AI, kể c
 | **§3 Wrapper hay moat:** dựng bảng bóc lớp trong moat-raw.md (9 lớp, cột "model ngày mai" và "chép 6 tháng"), gắn số nguồn cho từng lớp, bỏ câu "hàng trăm triệu user" vì không có nguồn, đề xuất hướng kết luận "AI mỏng, tổng thể dày". | Tự quyết đánh giá lớp hiệu ứng mạng là "Có, nhưng đang yếu đi" thay vì "Có". Tự viết câu kết luận và chọn vế "sai nếu AI agent thành nơi bắt đầu mua sắm", vì chính nước đi 3 ở §1 là Shopee vào ChatGPT. Quyết định không xét kênh ChatGPT là lớp "chép được" vì OpenAI nắm kênh này. | Đối chiếu từng ô "Bằng chứng" với số # trong sources.md. Số 53% / GMV $7,29 tỷ đã kiểm ở #10 (xem dòng §4). Giữ ⚠️ cho sự kiện 9.9/11.11/12.12 (chưa có nguồn) thay vì viết như đã chắc. #8 lúc đầu giữ ⚠️ vì 403, sau khi tự mở được bằng trình duyệt thì bỏ. |
 | **§4 Dự đoán:** đề xuất chọn lớp "hiệu ứng mạng" thay vì kênh ChatGPT (Sea không công bố số đơn từ ChatGPT nên khó kiểm chứng); đề xuất dự đoán Shopee < 50% GMV nhưng vẫn đứng thứ nhất; tự tính nếu giữ tốc độ +21%/+83% thì TikTok Shop vượt và nêu lý do không dự đoán điều đó. | Chốt ngưỡng 50%: năm qua Shopee giảm ~8 điểm (61→53), nếu giảm chậm lại thì vẫn rơi xuống dưới 50% nhưng chưa bị vượt. Chọn so cùng nguồn Q&Me, không so với VinVentures (56%) hay Uỷ ban Cạnh tranh (~65%). | Mở lại #10: đúng Q&Me, 05/2025–04/2026, Shopee 53% (từ 61%), TikTok Shop 44% (từ 33%), GMV $7,29 tỷ (+21%) và $5,96 tỷ (+83%), tổng $13,6 tỷ. Mở #24: Voucher Xtra "some rates" từ ~4% lên 5,5% (chỉ một số mức, không phải toàn bộ); bài gọi phí mới là "visibility maintenance" ≥1%/đơn, mình dịch là "phí duy trì hiển thị". |
 | **§5 AI log:** gom log thành bảng này, đánh dấu ⚠️ những ô chưa kiểm; ở lượt sau mở lại các nguồn #8, #10, #11, #24, #26–28 và báo nguồn nào khớp, nguồn nào lỗi. | Điền cột "tự làm", quyết định giữ ⚠️ ở những chỗ chưa kiểm được thay vì xoá. | Đối chiếu từng dòng bảng với notes/ai-log-raw.md (thêm dòng cho §3 và dòng kiểm nguồn mà log trước đó thiếu). |
-| **Kiểm bài trước khi nộp:** đối chiếu bài với memo.md, kiểm tự động mọi link (tất cả trả 200, trừ #4 và #8 trả 403), phát hiện số # trỏ vào notes/ (thêm mục Nguồn), câu về thư mục không tồn tại, câu "lực duy nhất có số" mâu thuẫn với lực kéo; commit và push lên GitHub. | Tự mở #4 và #8 bằng trình duyệt; dán nội dung #8 cho AI để đối chiếu. | Đọc lại các chỗ AI sửa trong §2, §3, §5 trước khi push. |
+| **Kiểm bài trước khi nộp:** đối chiếu bài với memo.md, kiểm tự động mọi link (tất cả trả 200, trừ #4 và #8 trả 403), phát hiện số # trỏ vào notes/ (thêm mục Nguồn), câu về thư mục không tồn tại, câu "lực duy nhất có số" mâu thuẫn với lực kéo; commit và push lên GitHub. | Tự mở #4 và #8 bằng trình duyệt; dán nội dung #4 và #8 cho AI để đối chiếu. #4 (Zacks, 10/08/2026) khớp cả 4 số đã trích: Compass Max v3.5, chuyển đổi +14% YoY Q1/2026, chatbot ~80% câu hỏi, chi phí CSKH −30%; đây là số toàn Shopee nên ghi rõ "không riêng VN". | Đọc lại các chỗ AI sửa trong §2, §3, §5 trước khi push. |
 
 **Ghi chú về cột "kiểm lại":** lượt mở lại #10, #11, #24, #26–28 do AI làm (dòng cuối [notes/ai-log-raw.md](notes/ai-log-raw.md)). AI trích nguyên văn câu gốc, mình đối chiếu các câu đó với số đã dùng trong bài.
 
@@ -144,7 +144,7 @@ Số #n trong bài trỏ tới danh sách dưới đây (chi tiết ngày đọc
 |---|---|
 | 2 | [Sea, 22/06/2026: hợp tác Sea × OpenAI](https://www.sea.com/news/406) |
 | 3 | [Contentgrip: Shopee trong ChatGPT](https://www.contentgrip.com/shopee-chatgpt-sea-openai-partnership/) |
-| 4 | [Nasdaq: Sea's AI push](https://www.nasdaq.com/articles/seas-ai-push-openai-could-deepen-shopees-competitive-edge-now) |
+| 4 | [Nasdaq (Zacks), 10/08/2026: Sea's AI push](https://www.nasdaq.com/articles/seas-ai-push-openai-could-deepen-shopees-competitive-edge-now) |
 | 5 | [BusinessWorld, 02/03/2026: Shopee Brands Summit](https://www.bworldonline.com/corporate/2026/03/02/733624/shopee-leverages-ai-to-empower-brands-shoppers) |
 | 6 | [domain-b: Sea × Google](https://www.domain-b.com/technology/artificial-intelligence/google-sea-ai-partnership-shopee-garena) |
 | 7 | [Bizhub, 04/07/2026: Shopee VN tập trung AI](https://bizhub.vietnamnews.vn/shopee-announces-business-strategy-focusing-on-ai-post407508.html) |
